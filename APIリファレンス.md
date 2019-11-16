@@ -32,4 +32,4 @@ GET
 
 ### URL
 
-`http://localhost:3000/api/is_sent?email="example@gmail.com"`
+`http://localhost:3000/api/is_sent?email=example@gmail.com`
